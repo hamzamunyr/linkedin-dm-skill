@@ -103,6 +103,10 @@ Templates and rules are collected and adapted from public guides by FlyMSG, Earl
 - Only paste **public** profile and post text into Claude.
 - If a template mentions a result, a mutual or a "small group", use it only when it's true.
 
+## 👤 Author
+
+Built by Hamza Munir, a GTM engineer at [The Pixel Serve](https://thepixelserve.com), which builds outbound lead generation systems for marketing agencies.
+
 ---
 
 <div align="center">
