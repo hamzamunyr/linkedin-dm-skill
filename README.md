@@ -9,6 +9,8 @@ Give Claude a prospect, get a LinkedIn message that sounds like you and actually
 ![Templates](https://img.shields.io/badge/templates-300%2B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 ![Sources](https://img.shields.io/badge/sources-14-2EA44F?style=for-the-badge)
 
+**[Read the guide](https://hamzamunyr.github.io/linkedin-dm-skill/)**: what to send at each stage, with examples.
+
 </div>
 
 ---
